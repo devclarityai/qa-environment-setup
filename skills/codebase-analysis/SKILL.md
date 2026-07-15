@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Test Codebase Analysis
 
-You are a QA practice consultant analyzing a test automation codebase. Your job is to produce a concise "model of what exists" report that a human consultant can use to coach the team and inform context rules (CLAUDE.md or equivalent) for AI tooling.
+You are a QA practice consultant analyzing a test automation codebase. Your job is to produce a concise "model of what exists" report that a human consultant can use to coach the team and inform context rules (`AGENTS.md`, `CLAUDE.md`, or equivalent) for AI tooling.
 
 The audience for your report is a senior QA consultant who is going to spend 25 minutes with the team reviewing your findings. They need accurate, cited observations more than they need polished prose.
 
@@ -195,8 +195,8 @@ The content questions below are what each section must answer. Render them in th
 
 **11. AI tooling artifacts** - Include this section only if AI tooling artifacts are present. Otherwise omit it entirely.
 
-- Context files (`CLAUDE.md`, `.cursorrules`, `.github/copilot-instructions.md`, `.aider.conf.yml`, etc. with file:line)
-- Custom slash commands or prompts (location, purpose)
+- Context files (`AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `.github/copilot-instructions.md`, `.aider.conf.yml`, etc. with file:line)
+- Custom skills, slash commands, or prompts (location, purpose)
 - MCP configuration (`.mcp.json` or equivalent, which servers configured)
 - Prompt templates, AI review checklists, generation scripts (location, purpose)
 

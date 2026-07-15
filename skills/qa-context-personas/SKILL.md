@@ -31,10 +31,15 @@ playwright-cli --version
 playwright-cli install --skills
 
 # 3. Session name — use -s=<output> for all playwright-cli calls this run
-echo "personas-$RANDOM"
+node -e "console.log('personas-' + Date.now())"
 ```
 
-If `playwright-cli` is not found, install it first: `npm install -g @playwright/cli@latest && playwright-cli install --skills`
+If `playwright-cli` is not found, install it by running these two commands separately (chaining with `&&` can fail on Windows):
+
+```bash
+npm install -g @playwright/cli@latest
+playwright-cli install --skills
+```
 
 Use the output from step 3 as your `-s=` value for every `playwright-cli` call this run.
 
@@ -74,7 +79,7 @@ a team before keeping - reject generic filler.
 ### Step 3: Write to the reference file
 
 Fold the area context and personas into the skill's reference file (e.g. a
-`reference/*.md` the QA skills read, or a layered CLAUDE.md / rules file). Keep it
+`reference/*.md` the QA skills read, or a layered `AGENTS.md` / `CLAUDE.md` / rules file). Keep it
 layered and lean. Flag what belongs in a rules file vs a skill reference.
 
 ### Step 4: Re-run and compare

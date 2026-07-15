@@ -78,7 +78,7 @@ This list is the point. Present everything and wait for the tester to judge it.
 - Never invent fields, validation messages, or states without flagging them as unverified.
 - Every case carries an explicit oracle.
 - For behavior/screenshot roads, generate from what was observed, not from assumptions.
-- Stay tool-generic: this workflow runs the same with Claude, Copilot, or any assistant.
+- Stay tool-generic: this workflow runs the same with Claude, Cursor, Copilot, or any assistant.
 
 ## Anti-patterns
 
