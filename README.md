@@ -7,6 +7,28 @@ Choose the folder for the AI coding tool you have chosen and follow the homework
 - **`github-copilot/`** - GitHub Copilot setup (instructions + prompts)
 - **`cursor/`** - Cursor setup (rules + skills)
 
+The shared QA skills pack lives in `skills/`. Copy it into the skills path for your tool: `.claude/skills/` for Claude Code, `.cursor/skills/` for Cursor, `.agents/skills/` for Codex, `.github/skills/` for Copilot. Do not overwrite skills you already have, merge the folders.
+
+## Session 2 Workshop
+
+Two parts, both in a working session.
+
+**Part one, in your own test repo.** Get the files in place, on a branch.
+
+1. `git checkout -b context-rules`
+2. Copy `skills/` into the skills path for your tool
+3. Create a context file: `/init` in Claude Code or Codex, or start from the template in your tool's folder here
+4. Commit and push the branch
+
+**Part two, in the practice repo.** Get your machine past every install, on the repo that Foundational Training and the Deep Dive both start in.
+
+1. `git clone --branch environment-setup https://github.com/devclarityai/tests-demo-devclarity`
+2. Copy `skills/environment-check/` into the skills path for your tool
+3. Run the `environment-check` skill and work through what it reports
+4. Explore the app once it runs
+
+The `environment-check` skill takes a machine from a fresh clone to a passing Playwright test. It checks node and npm, repo dependencies, browser binaries, `playwright-cli`, the Playwright MCP server, and `.playwright.env`, then runs one smoke test to prove the chain works. It verifies everything before it changes anything and asks before every install. macOS, Windows, and WSL are all covered, with the platform-specific failures in `skills/environment-check/references/os-notes.md`.
+
 ## Context File Conventions (CLAUDE.md / AGENTS.md)
 
 Whichever tool you use, the project-level context file (`CLAUDE.md` for Claude Code, `AGENTS.md` for Codex, equivalent rules files for Cursor and Copilot) should follow the same structure so a QA test automation repo gives the agent consistent grounding.
