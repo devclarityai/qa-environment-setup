@@ -22,12 +22,16 @@ Two parts, both in a working session.
 
 **Part two, in the practice repo.** Get your machine past every install, on the repo that Foundational Training and the Deep Dive both start in.
 
-1. `git clone --branch environment-setup https://github.com/devclarityai/tests-demo-devclarity`
-2. Copy `skills/environment-check/` into the skills path for your tool
-3. Run the `environment-check` skill and work through what it reports
-4. Explore the app once it runs
+1. `git clone https://github.com/devclarityai/tests-demo-devclarity`
+2. `npm install`
+3. Run the `environment-check` skill and work through what it reports, until every dependency is set up. The skill is already in the repo, so there is nothing to copy in
+4. Open Chrome, go to the `BASE_URL` in your `.playwright.env`, log in, and explore the app we will be testing
 
-The `environment-check` skill takes a machine from a fresh clone to a passing Playwright test. It checks node and npm, repo dependencies, browser binaries, `playwright-cli`, the Playwright MCP server, and `.playwright.env`, then runs one smoke test to prove the chain works. It verifies everything before it changes anything and asks before every install. macOS, Windows, and WSL are all covered, with the platform-specific failures in `skills/environment-check/references/os-notes.md`.
+The `environment-check` skill takes a machine from a fresh clone to a passing Playwright test. It checks node and npm, repo dependencies, browser binaries, `playwright-cli`, the Playwright MCP server, and `.playwright.env`, then runs one test to prove the chain works. It verifies everything before it changes anything and asks before every install. macOS, Windows, and WSL are all covered, with the platform-specific failures in `skills/environment-check/references/os-notes.md`.
+
+The canonical copy lives here in `skills/environment-check/`. It is also committed into the practice repo, which is why part two has no copy step.
+
+Your `.playwright.env` values (`BASE_URL`, login, API keys) are shared in chat during the session, one environment per attendee.
 
 ## Context File Conventions (CLAUDE.md / AGENTS.md)
 
