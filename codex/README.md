@@ -2,7 +2,7 @@
 
 1. Checkout a branch called `context-rules`.
 
-2. Add [`AGENTS.md`](/Users/markhutter/code/devclarity/environment-setup/codex/AGENTS.md)
+2. Add [`AGENTS.md`](./AGENTS.md)
    to the root of your repo.
 
 3. Improve context in key areas from inside Codex.

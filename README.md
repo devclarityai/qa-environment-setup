@@ -9,6 +9,15 @@ Choose the folder for the AI coding tool you have chosen and follow the homework
 
 The shared QA skills pack lives in `skills/`. Copy it into the skills path for your tool: `.claude/skills/` for Claude Code, `.cursor/skills/` for Cursor, `.agents/skills/` for Codex, `.github/skills/` for Copilot. Do not overwrite skills you already have, merge the folders.
 
+Several of these skills use Microsoft's [`playwright-cli`](https://github.com/microsoft/playwright-cli) skill, which is not bundled here. Install it from Microsoft, in the root of your repo:
+
+```bash
+npm install -g @playwright/cli@latest
+playwright-cli install --skills
+```
+
+In Claude Code, use `playwright-cli install --skills=claude` for the second command.
+
 ## Session 2 Workshop
 
 Two parts, both in a working session.
@@ -22,7 +31,7 @@ Two parts, both in a working session.
 
 **Part two, in the practice repo.** Get your machine past every install, on the repo that Foundational Training and the Deep Dive both start in.
 
-1. `git clone https://github.com/devclarityai/tests-demo-devclarity`
+1. `git clone https://github.com/devclarityai/tests-demo-devclarity` (if GitHub says the repository is not found, ask your instructor for access)
 2. `npm install`
 3. Run the `environment-check` skill and work through what it reports, until every dependency is set up. The skill is already in the repo, so there is nothing to copy in
 4. Open Chrome, go to the `BASE_URL` in your `.playwright.env`, log in, and explore the app we will be testing
